@@ -388,3 +388,22 @@ select{appearance:none;background-image:url("data:image/svg+xml;utf8,<svg xmlns=
 .pharaoh__art .ph-body{animation:ph-bob 5.2s ease-in-out infinite;transform-origin:50% 100%}
 .pharaoh__art .ph-eyes{animation:ph-blink 6.4s ease-in-out infinite;transform-origin:44px 55px}
 .pharaoh__art{transition:transform .18s ease}
+
+/* ---------- dedication ---------- */
+.dedication{
+  text-align:center;padding:1.5rem 1rem 1.6rem;
+  border-bottom:1px solid var(--line-soft);
+  background:linear-gradient(180deg,rgba(252,247,236,.9),rgba(246,237,221,0));
+}
+.dedication__text{
+  margin:0;font-family:var(--display);font-size:clamp(1.05rem,2.6vw,1.3rem);
+  color:#5C5041;letter-spacing:.2px;line-height:1.9;
+}
+.dedication__text::before,.dedication__text::after{
+  content:"";display:inline-block;width:28px;height:1px;background:var(--line);
+  vertical-align:middle;margin:0 .9rem;
+}
+@media (max-width:600px){
+  .dedication{padding:1.1rem .8rem 1.2rem}
+  .dedication__text::before,.dedication__text::after{width:16px;margin:0 .55rem}
+}

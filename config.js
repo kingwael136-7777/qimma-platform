@@ -15,6 +15,9 @@ window.QIMMA_CONFIG = {
   supabaseKey: "sb_publishable_YUR2U5ffdw66qTMf9ovbfg_ncQmfc7l",
   bucket: "lesson-files",
 
-  // اسم المهرجان الصغير (تميمة المنصة)
+  // سطر الإهداء (سيبه فاضي "" لو عايز تخفيه)
+  dedication: "الرجاء الدعاء لوالدتي بالرحمة والمغفرة",
+
+  // اسم التميمة
   mascotName: "توت",
 };

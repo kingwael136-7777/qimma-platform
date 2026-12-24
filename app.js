@@ -305,7 +305,9 @@
       )
       .join("");
 
+    const dedication = (cfg.dedication || "").trim();
     view.innerHTML = `
+      ${dedication ? `<div class="dedication"><p class="dedication__text">${esc(dedication)}</p></div>` : ""}
       <section class="hero"><div class="wrap hero__grid">
         <div>
           <span class="eyebrow">${esc(cfg.subjectName)} · ${esc(cfg.gradesLine)}</span>
